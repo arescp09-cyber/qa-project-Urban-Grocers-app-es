@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Pytest
+.pytest_cache/
+
+
+
+
+
+
+
+
+
